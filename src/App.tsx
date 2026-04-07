@@ -1,7 +1,4 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
- */
+
 
 import { ReactNode } from "react";
 import { motion } from "motion/react";
@@ -70,7 +67,7 @@ export default function App() {
             Available for Internships
           </span>
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 tracking-tighter leading-tight">
-            I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">{PROFILE.name}</span>
+            I'm <span className="text-transparent bg-clip-text bg-linear-to-r from-indigo-400 to-purple-400">{PROFILE.name}</span>
           </h1>
           <p className="text-xl md:text-2xl text-slate-400 mb-10 leading-relaxed font-light">
             {PROFILE.tagline}
@@ -125,7 +122,7 @@ export default function App() {
             </div>
           </div>
           <div className="relative group">
-            <div className="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-3xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+            <div className="absolute -inset-1 bg-linear-to-r from-indigo-500 to-purple-500 rounded-3xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
             <img
               src="https://picsum.photos/seed/profile/600/600"
               alt="Profile"
@@ -207,7 +204,7 @@ export default function App() {
         <div className="space-y-8">
           {EXPERIENCE.map((exp, i) => (
             <div key={i} className="relative pl-8 border-l border-white/10 pb-8 last:pb-0">
-              <div className="absolute left-[-5px] top-0 w-2.5 h-2.5 bg-indigo-500 rounded-full shadow-[0_0_10px_rgba(99,102,241,0.5)]" />
+              <div className="absolute left-5px top-0 w-2.5 h-2.5 bg-indigo-500 rounded-full shadow-[0_0_10px_rgba(99,102,241,0.5)]" />
               <div className="flex flex-col md:flex-row md:items-center justify-between mb-2">
                 <h3 className="text-xl font-bold text-white">{exp.role}</h3>
                 <span className="text-sm font-medium text-indigo-400">{exp.period}</span>
@@ -221,7 +218,7 @@ export default function App() {
 
       {/* Contact Section */}
       <Section title="Get In Touch" icon={Mail} id="contact">
-        <div className="bg-gradient-to-br from-indigo-600 to-purple-600 rounded-[2.5rem] p-12 text-center text-white">
+        <div className="bg-linear-to-br from-indigo-600 to-purple-600 rounded-[2.5rem] p-12 text-center text-white">
           <h2 className="text-4xl font-bold mb-6">Let's work together</h2>
           <p className="text-xl text-white/80 mb-10 max-w-2xl mx-auto">
             I'm currently looking for internship opportunities and open-source projects to contribute to.
